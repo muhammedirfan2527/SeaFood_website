@@ -1,0 +1,51 @@
+/* General navbar styling */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo styling */
+.nav-logo {
+    height: 50px;
+    cursor: pointer;
+}
+
+/* Links container styling */
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+/* Individual link styling */
+.nav-links a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #ff5722;
+}
+
+/* Profile icon styling */
+.nav-profile {
+    height: 40px;
+    cursor: pointer;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none; /* Hide links on small screens */
+    }
+    .nav-profile {
+        height: 30px;
+    }
+}

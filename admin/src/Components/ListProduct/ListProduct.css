@@ -1,0 +1,77 @@
+/* General styling for list product component */
+.list-product {
+    margin: 50px 5%;
+    font-family: Arial, sans-serif;
+}
+
+.list-product h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.listproduct-format-main {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1.5fr 1fr 1fr 1.5fr 1fr 1fr;
+    align-items: center;
+    gap: 15px;
+    font-weight: bold;
+    color: #555;
+    padding: 10px 0;
+    border-bottom: 1px solid #e2e2e2;
+}
+
+.listproduct-format {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1.5fr 1fr 1fr 1.5fr 1fr 1fr;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    color: #333;
+}
+
+.listproduct-product-icon {
+    width: 100px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.listproduct-remove-icon {
+    width: 20px;
+    cursor: pointer;
+}
+
+.listproduct-update-link {
+    text-decoration: none;
+    color: #007bff;
+    cursor: pointer;
+}
+
+.listproduct-update-link:hover {
+    text-decoration: underline;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #e2e2e2;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .listproduct-format-main,
+    .listproduct-format {
+        grid-template-columns: repeat(7, 1fr);
+        gap: 10px;
+        font-size: 14px;
+    }
+
+    .listproduct-product-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .listproduct-remove-icon {
+        width: 18px;
+    }
+}

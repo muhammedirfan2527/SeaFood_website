@@ -1,0 +1,135 @@
+/* Navbar.css */
+
+/* General styles for the navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 10px 20px;
+    color: #fff;
+}
+
+/* Styles for the logo */
+.nav-logo p {
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Styles for the dropdown menu icon (visible on smaller screens) */
+.nav-dropdown {
+    display: none;
+    cursor: pointer;
+    width: 30px;
+    height: 30px;
+}
+
+/* Styles for the navigation menu */
+.nav-menu {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Styles for each menu item */
+.nav-menu li {
+    margin: 0 10px;
+    position: relative;
+}
+
+/* Styles for the underline effect on menu items */
+.nav-menu li hr {
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    right: 0;
+    border: none;
+    height: 2px;
+    background-color: #fff;
+}
+
+/* Styles for the links within the menu */
+.nav-menu a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Styles for the login and cart section */
+.nav-login-cart {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    
+}
+
+/* Styles for the span elements within the login and cart section */
+.nav-login-cart span {
+    margin-right: 10px;
+}
+
+/* Styles for the buttons within the login and cart section */
+.nav-login-cart button {
+    background-color: #ff5722;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    margin-right: 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+/* Hover effect for the buttons */
+.nav-login-cart button:hover {
+    background-color: #e64a19;
+}
+
+/* Styles for the cart image */
+.nav-login-cart img {
+    width: 35px;
+}
+
+/* Styles for the cart count badge */
+.nav-cart-count {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -30px;
+    margin-left: -40px;
+    font-size: 14px;
+    background-color: #ff5722;
+    color: #fff;
+}
+
+/* Class to make the navigation menu visible on smaller screens */
+.nav-menu-visible {
+    display: block !important;
+}
+
+/* Responsive styles for smaller screens */
+@media (max-width: 768px) {
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        background-color: #444;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        padding: 10px;
+    }
+
+    .nav-dropdown {
+        display: block;
+    }
+
+    .nav-menu li {
+        margin: 10px 0;
+    }
+}
