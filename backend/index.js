@@ -11,7 +11,7 @@ app.use(express.json());
 app.use(cors());
 
 //Database Connection with MongoDB
-mongoose.connect("mongodb+srv://irfanchaneliparambil:789654123@cluster0.xciiycc.mongodb.net/SeaFood");
+mongoose.connect("mongodb+srv://irfanchaneliparambil:7531598426@cluster0.xciiycc.mongodb.net/SeaFood");
 
 // API Creation
 app.get("/", (req, res) => {
